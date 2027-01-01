@@ -182,7 +182,7 @@ Please use the [issue tracker](https://github.com/cloudopsworks/claude-code-skil
 
 ## Copyrights
 
-Copyright © 2021-2026 [Cloud Ops Works LLC](https://cloudopsworks.co)
+Copyright © 2021-2027 [Cloud Ops Works LLC](https://cloudopsworks.co)
 
 
 
